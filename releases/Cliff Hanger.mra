@@ -64,6 +64,8 @@
         <part crc="5922e710" name="cliff_u5.bin"/>
     </rom>
 
+    <file type="s" index="0" path="CliffHanger.dlv" delay="1"/>
+
     <remark>Cliff Hanger (Stern) - Pioneer PR-8210</remark>
     <mratimestamp>20260907000000</mratimestamp>
 </misterromdescription>

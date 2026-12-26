@@ -69,6 +69,8 @@
         <part crc="31ec4687" name="z03_1001_vyw-053_v1-0.bin"/>
     </rom>
 
+    <file type="s" index="0" path="AstronBelt.dlv" delay="1"/>
+
     <remark>Astron Belt (Sega)</remark>
     <mratimestamp>20261016000000</mratimestamp>
 </misterromdescription>

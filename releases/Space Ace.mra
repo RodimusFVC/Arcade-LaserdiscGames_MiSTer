@@ -60,6 +60,8 @@
         <part crc="31ec4687" name="z03_1001_vyw-053_v1-0.bin"/>
     </rom>
 
+    <file type="s" index="0" path="SpaceAce.dlv" delay="1"/>
+
     <remark>Space Ace (Cinematronics)</remark>
     <mratimestamp>20260703000000</mratimestamp>
 </misterromdescription>

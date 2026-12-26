@@ -58,6 +58,8 @@
         <part crc="6ec2f9c1" name="dl_b_u5.bin"/>
     </rom>
 
+    <file type="s" index="0" path="DragonsLair.dlv" delay="1"/>
+
     <remark>Dragon's Lair (US Rev. B, Pioneer PR-7820) (Cinematronics)</remark>
     <mratimestamp>20260703000000</mratimestamp>
 </misterromdescription>

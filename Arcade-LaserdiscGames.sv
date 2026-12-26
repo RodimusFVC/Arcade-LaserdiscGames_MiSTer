@@ -173,7 +173,9 @@ assign VIDEO_ARY = horz ? ((!ar) ? (band_off ? 12'd480 : 12'd500) : 12'd0) : ((!
 localparam CONF_STR = {
 	// Entry 0 is the OSD title AND the .dlv folder name: both MRAs carry <setname same_dir="1">,
 	"LaserdiscGames;;",
-	"SC0,DLV,Load Disc;",
+	// S0, not SC0: with C, Main re-mounts the remembered disc at start and the MRA's <file> line then
+	// mounts it a second time, which leaves the streamer stalled after the header.
+	"S0,DLV,Load Disc;",
 	"H1O9,Disc Side,Side 1,Side 2;",
 	"-;",
 	"P1,Video;",

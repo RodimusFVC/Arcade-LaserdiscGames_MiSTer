@@ -70,6 +70,8 @@
         <part crc="eddf8872" name="m3yrom1.bin"/>
     </rom>
 
+    <file type="s" index="0" path="Mach3.dlv" delay="1"/>
+
     <remark>M.A.C.H. 3 (Mylstar) - 8088 + Pioneer PR-8210</remark>
     <mratimestamp>20260912000000</mratimestamp>
 </misterromdescription>

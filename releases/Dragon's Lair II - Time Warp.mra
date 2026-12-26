@@ -37,6 +37,8 @@
         <part crc="e9453a1b" name="dl2_319.bin"/>
     </rom>
 
+    <file type="s" index="0" path="DragonsLair2.dlv" delay="1"/>
+
     <remark>Dragon's Lair II - Time Warp (Leland)</remark>
     <mratimestamp>20261015000000</mratimestamp>
 </misterromdescription>

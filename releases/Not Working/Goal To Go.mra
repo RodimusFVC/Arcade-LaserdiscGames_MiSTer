@@ -69,6 +69,8 @@
         <part crc="9e4c8aa2" name="gtg.rm4"/>
     </rom>
 
+    <file type="s" index="0" path="GoalToGo.dlv" delay="1"/>
+
     <remark>Goal To Go (Stern) - Pioneer PR-8210 - Cliff Hanger hardware</remark>
     <mratimestamp>20260909000000</mratimestamp>
 </misterromdescription>

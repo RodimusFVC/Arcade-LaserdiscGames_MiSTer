@@ -59,6 +59,8 @@
         <part crc="31ec4687" name="z03_1001_vyw-053_v1-0.bin"/>
     </rom>
 
+    <file type="s" index="0" path="ThayersQuest.dlv" delay="1"/>
+
     <remark>Thayer's Quest (RDI Video Systems) - conversion kit for Dragon's Lair / Space Ace cabinets</remark>
     <mratimestamp>20260905000000</mratimestamp>
 </misterromdescription>

@@ -55,6 +55,8 @@
         <part crc="31ec4687" name="z03_1001_vyw-053_v1-0.bin"/>
     </rom>
 
+    <file type="s" index="0" path="SuperDonQuixote.dlv" delay="1"/>
+
     <remark>Super Don Quix-ote (Universal) - Pioneer LD-V1000 - long scenes set</remark>
     <mratimestamp>20260909000000</mratimestamp>
 </misterromdescription>

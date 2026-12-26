@@ -64,6 +64,8 @@
         <part crc="c3d245ca" name="usvsyrom.1"/>
     </rom>
 
+    <file type="s" index="0" path="UsVsThem.dlv" delay="1"/>
+
     <remark>Us vs Them (Mylstar) - 8088 + Pioneer PR-8210</remark>
     <mratimestamp>20260912000000</mratimestamp>
 </misterromdescription>

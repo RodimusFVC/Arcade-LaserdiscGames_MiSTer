@@ -13,9 +13,6 @@ Upstream attribution
 
   (MAME's file headers name the copyright holder but give no year, so none is stated below.)
 
-  verify/jt49cmp/* is an information-only comparison harness of our own; it compiles jotego's jt49 (GPL-3.0) from a
-  scratch copy made in the build folder at run time. No jt49 code is part of this chip or of this folder.
-
 Everything in this chip folder is distributed under the BSD 3-Clause License below.
 
 BSD 3-Clause License
